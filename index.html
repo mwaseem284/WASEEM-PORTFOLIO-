@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name – Video Editor & Thumbnail Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7fb;--surface:#fff;--ink:#14142b;--muted:#5a5a75;--blue:#2b3bff;--yellow:#ffd23f;--line:#dcdcea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1020;--surface:#191a33;--ink:#f2f2fb;--muted:#a3a3c2;--blue:#7a86ff;--line:#2d2e52}}
+:root[data-theme="dark"]{--bg:#0f1020;--surface:#191a33;--ink:#f2f2fb;--muted:#a3a3c2;--blue:#7a86ff;--line:#2d2e52}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(28px,6vw,40px);margin-bottom:24px}
+.hero{padding-top:40px}
+.hero h1{font-size:clamp(40px,11vw,84px);font-weight:800;letter-spacing:-.03em}
+.hero p{max-width:46ch;color:var(--muted);font-size:18px;margin:20px 0 28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin:0 8px 8px 0}
+.btn.main{background:var(--yellow);color:#14142b}
+.btn.alt{border:2px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.frame{margin-top:40px;aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#2b3bff,#6a2bff);position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(22px,6vw,48px);text-align:center;padding:20px}
+.frame .tc{position:absolute;left:14px;bottom:26px;font:500 13px 'DM Sans',sans-serif;background:rgba(0,0,0,.55);padding:2px 8px;border-radius:4px}
+.frame .bar{position:absolute;left:0;bottom:0;height:8px;width:100%;background:rgba(255,255,255,.3)}
+.frame .bar i{display:block;height:100%;width:62%;background:var(--yellow)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.thumb{aspect-ratio:16/9;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-weight:700;color:#14142b}
+.t1{background:var(--yellow)}.t2{background:#ff6b6b}.t3{background:#7be0ad}.t4{background:#8ec5ff}.t5{background:#ffb86b}.t6{background:#d3b6ff}
+.cap{font-size:14px;color:var(--muted);margin:8px 0 0}
+.track{display:grid;gap:10px}
+.clip{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:8px;padding:16px 18px}
+.clip:nth-child(2){border-left-color:var(--yellow);margin-left:clamp(0px,6vw,48px)}
+.clip:nth-child(3){margin-left:clamp(0px,12vw,96px)}
+.clip h3{font-size:20px;margin-bottom:4px}
+.clip p{margin:0;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+.tools li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.contact a{color:var(--blue);font-weight:700}
+footer{padding:32px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:no-preference){.frame .bar i{animation:play 6s linear infinite}@keyframes play{from{width:0}to{width:100%}}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<h1>Videos people watch. Thumbnails people click.</h1>
+<p>Hi, I’m Your Name – a freelance video editor and thumbnail designer. I help YouTubers and brands get more views with clean edits and click-worthy covers.</p>
+<a class="btn main" href="#contact">Hire me</a><a class="btn alt" href="#work">See my work</a>
+<div class="frame" role="img" aria-label="Sample video frame">Your best thumbnail goes here<span class="tc">00:42 / 01:08</span><span class="bar"><i></i></span></div>
+</section>
+
+<section id="work">
+<h2>Thumbnails</h2>
+<div class="grid">
+<div><div class="thumb t1">Thumbnail 1</div><p class="cap">Gaming channel – CTR up 40%</p></div>
+<div><div class="thumb t2">Thumbnail 2</div><p class="cap">Vlog channel</p></div>
+<div><div class="thumb t3">Thumbnail 3</div><p class="cap">Tech review</p></div>
+<div><div class="thumb t4">Thumbnail 4</div><p class="cap">Education channel</p></div>
+<div><div class="thumb t5">Thumbnail 5</div><p class="cap">Podcast</p></div>
+<div><div class="thumb t6">Thumbnail 6</div><p class="cap">Business brand</p></div>
+</div>
+</section>
+
+<section>
+<h2>What I do</h2>
+<div class="track">
+<div class="clip"><h3>Video editing</h3><p>YouTube videos, Reels, Shorts and TikToks with cuts, captions, sound and color.</p></div>
+<div class="clip"><h3>Thumbnail design</h3><p>Bold, readable thumbnails made for small screens, with 2 free revisions.</p></div>
+<div class="clip"><h3>Channel packages</h3><p>Edit and thumbnail together, delivered on a fixed schedule.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Tools I use</h2>
+<ul class="tools"><li>Premiere Pro</li><li>After Effects</li><li>Photoshop</li><li>DaVinci Resolve</li><li>CapCut</li><li>Canva</li></ul>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s work together</h2>
+<p>Order on <a href="https://www.fiverr.com/">Fiverr</a> or <a href="https://www.upwork.com/">Upwork</a>, or message me directly:</p>
+<p><a href="mailto:you@example.com">you@example.com</a> · <a href="https://wa.me/920000000000">WhatsApp</a> · <a href="https://instagram.com/">Instagram</a></p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Your Name</div></footer>
+</body>
+</html>
